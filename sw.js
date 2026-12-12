@@ -1,8 +1,8 @@
 // Guarda o app no aparelho para funcionar sem internet (fóruns com sinal fraco).
 // Com internet, busca sempre a versão mais nova do GitHub; sem internet, usa a cópia guardada.
-// Os caches deste app começam com "relfoto-": outros apps do mesmo GitHub (ex.: o Simulador) não são tocados.
-const PREFIXO = 'relfoto-';
-const CACHE = PREFIXO + 'v8';
+// Os caches deste app começam com "fiscal-": outros apps do mesmo GitHub (ex.: o Simulador) não são tocados.
+const PREFIXO = 'fiscal-';
+const CACHE = PREFIXO + 'v1';
 const ARQUIVOS = ['./', './index.html', './jspdf.umd.min.js', './manifest.webmanifest', './icone-192.png', './icone-512.png'];
 
 self.addEventListener('install', e => {

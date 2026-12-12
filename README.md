@@ -5,7 +5,7 @@ Aplicativo web para vistoria dos Fóruns, com dois módulos e um botão para alt
 - **Relatório fotográfico:** checklist de áreas externas, ambientes internos e coberta, fotos pelo celular e relatório fotográfico em PDF no padrão do TJCE.
 - **Vistoria técnica e atualização cadastral:** 77 itens em 23 grupos (estrutura, coberta, instalações, acessibilidade etc.), nota de 1 (Ótimo) a 4 (Péssimo) ou N/A, observações e fotos por item, conclusão técnica, **nota de 0 a 10 da situação do imóvel** (média ponderada dos grupos) e laudo em PDF com anexo fotográfico.
 
-Antigo *Sistema de Geração de Relatórios Fotográficos*. O endereço do app continua o mesmo.
+Antigo *Sistema de Geração de Relatórios Fotográficos*. Endereço do app: https://carlosleannarciso-svg.github.io/Sistema-de-Fiscalizacao-Predial---Unificado/
 
 Desenvolvido por **Carlos Narciso** – Técnico Judiciário – TJCE.
 
